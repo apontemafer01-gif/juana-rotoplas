@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juana Rotoplas</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #e0f2fe;
+      color: #0f172a;
+    }
+
+    header {
+      background: #0284c7;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .hero {
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(to bottom right, #38bdf8, #0ea5e9);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      font-size: 1.3rem;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 10px;
+      background: white;
+      color: #0284c7;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #dbeafe;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Juana Rotoplas 💧</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#historia">Historia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h1>La Reina del Agua</h1>
+    <p>Conoce a Juana Rotoplas, la señora más famosa del barrio por ayudar a todos con agua y alegría.</p>
+    <button class="btn" onclick="mensaje()">Saludar a Juana</button>
+  </section>
+
+  <section id="historia">
+    <h2>¿Quién es Juana Rotoplas?</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Heroína del barrio</h3>
+        <p>Juana siempre ayuda a sus vecinos cuando falta el agua.</p>
+      </div>
+
+      <div class="card">
+        <h3>Tanque legendario</h3>
+        <p>Tiene un enorme tanque Rotoplas azul visible desde toda la calle.</p>
+      </div>
+
+      <div class="card">
+        <h3>Frase famosa</h3>
+        <p>“Mientras haya agua, hay esperanza”.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Mensaje para Juana</h2>
+    <p>Gracias por mantener hidratado al vecindario 💙</p>
+  </section>
+
+  <footer>
+    <p>© 2026 - Página oficial de Juana Rotoplas</p>
+  </footer>
+
+  <script>
+    function mensaje() {
+      alert('¡Juana Rotoplas te manda saludos! 💧');
+    }
+  </script>
+
+</body>
+</html>
